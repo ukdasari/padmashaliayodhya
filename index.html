@@ -214,6 +214,17 @@ html[lang=te] .links a{font-size:.88rem}
 @media(min-width:921px) and (max-width:1180px){html[lang=te] .links{gap:12px}html[lang=te] .links a{font-size:.8rem}}
 
 
+
+/* UPI */
+.upi{display:grid;grid-template-columns:180px minmax(0,1fr);gap:22px;align-items:start;margin-top:14px;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--cream)}
+.upi-qr{width:180px;height:180px;border-radius:10px;background:#fff;padding:6px;border:1px solid var(--line);image-rendering:pixelated}
+.upi-info h4{font-family:var(--serif);font-size:1.3rem;color:var(--maroon)}
+.upi-info p{font-size:.9rem;color:var(--muted);margin:4px 0 10px}
+.upi-info .upi-note{font-size:.8rem;margin-top:10px}
+.upi-open{display:none;padding:10px 18px}
+@media(hover:none) and (pointer:coarse){.upi-open{display:inline-block}}
+@media(max-width:560px){.upi{grid-template-columns:1fr;justify-items:center;text-align:center}.upi .row{justify-content:center;gap:12px}.upi-qr{width:220px;height:220px}}
+
 /* footer */
 footer{background:#2a0b10;color:#d9c3bb;padding:60px 0 26px;font-size:.9rem}
 .f-grid{display:grid;grid-template-columns:1fr;gap:40px;max-width:640px}
@@ -414,6 +425,16 @@ footer h4{font-family:var(--serif);color:var(--gold-l);font-size:1.3rem;margin-b
         <div class="row"><div><span data-te="ఖాతా సంఖ్య">Account No.</span><b>4225 8538 601</b></div><button class="copy" data-v="42258538601" data-te="కాపీ">Copy</button></div>
         <div class="row"><div><span data-te="బ్యాంక్">Bank</span><b>State Bank of India, Somajiguda Branch</b></div></div>
         <div class="row"><div><span data-te="IFSC కోడ్">IFSC Code</span><b>SBIN0020063</b></div><button class="copy" data-v="SBIN0020063" data-te="కాపీ">Copy</button></div>
+        <div class="upi">
+          <img class="upi-qr" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAjgAAAI4AQMAAABduwG1AAAABlBMVEUaGhr///8SYIb4AAAEg0lEQVR42u2d227bQBBDif7/P0+L2BoervvUBgWKpYO0kiPtw4KY4dy4mu/5qOt0na7TdbpO1/nH6+j1eV39+ubrn6//9b7R+6F5Xb9eFN/8oe/5dJ3/ax0tFr/gQEABXvO+ka+BpeLndvy87c6DB1ofomfeD+3TWnB1n4sfLXzsHV9O6wNZzx+Kn+IH9me0pmYNkh4b9Pi02b8UP8UP+I/xI9Nr82qDR8+T5T/Fj6OoP/hp/FX8gOtkgPXE8TPA1/PN5Lvd58v5j0Qn9rZLa5uWASWyjMDu883+ayJgn80h4ncZs40VqHTxczd+7JWeVOJjfkafDwgWqvan/GczOgAG6hkTnCcd3QO57vPF+JEG97KRwc37oWU/eLb+q/mfI828cLEHc2ymLHk0fm/+Z7L+ZbrsNHNU5h2dNX6v/2KuB5WJgbPa6Iwh/sKs+Lk9/7xmxnxoXViG62BJSAB1n6/OPzvbM4OckAtdwEpc1/4UP6hMSEeDIdlPIuwJzmp/yn9shtj9I+eBHKnL/q7xV9dRIMV3EyFYNCg66ehEY/Fztf1xQ757Ede0oBLmQsb41eKn8ZeAm3BOkw5u+AwqZsXP5fznCNkVHDkq8uvEmEwsfm7vH0MJFT5NQXnkPKK7f8p/6r/IdEij3csxOaBBLtT4q/YHNQsw4+DWTEhrMKFa/lP8HCzZETv49G9mmz2y2n2+O/9sovxReR+ARWjuGLTTFz+X9x9G2+qiIgj0Gh9mFJs/LH6G7YdCF7S/J+/R2fBa/JT/HDocElxYlCw42wMdme7z3fWLUNMwyxnMDTp+P8U4ip/r53ei3WenTaMRKBs2jne7z5fP7yBStxMTihuH/YlkdfFzff0rJOlyYAe101CTEsZXu8939/8I44PyRJgnMiIXhNi+8Xvxw4kuGKNjjPmQABJpdvHT/M/I9YiMrqBad4ztTOffix/IsEzo1o0oNjYfE2NPyFb83D6/rFRAXPqzPEdnef4Yxug+X55/lmvwisqE9X/sw4YLlP+0/s4yF2vrzjVbalVQ0ZzqjxU/Z2GCdmYgN8/UtJSqrN3n6/V/oN6LGcLI+czR7aHWT4sfVrcGOWeIzsv2Bu2sU/2o4od1C49YUIDVPWNjth169cVP/dcRduWkqTgjBi6t5n+KHxgd1DIo6zsh+iNlNF/8tP61zYSEyUQlHrlEFMFqf4qfofuiEJlY5UK9HaMajd+LH5REMaaTVxS5o0Zr59+LH4U2OJjxwZnNmjMxXfw0/4wyKRXsFIlC+7NDEbr4uX5+UBIPcMp0TzBs8qTWL4of94J9+C7lOZXp3hDBFz/X5w8tb4gBC0fpypK7qv/TdXTWRdFQiNPfJ8RacGAGKVH3ueef4hwDYAXzp3N6s9bfix+evyydicQJnybMLg/Pdyp+ev47k4OnyAaJ9BynphY/xY8TQHFAU2QOOUV4nMBT/BQ/Cq0NkUDTHIXqYfU3ip/hmAXnlvOML06+KzBV/DT+EpUSBAc2qSQVgRk1ObrPzf/8zafrdJ2u03W6Ttf5l+v8BPZg/six4YgpAAAAAElFTkSuQmCC" alt="UPI QR code for Sri Bhaktha Markandeya Padmashaliya Nityaanna Satram" width="180" height="180">
+          <div class="upi-info">
+            <h4 data-te="UPI ద్వారా స్కాన్ చేసి చెల్లించండి">Scan &amp; Pay with UPI</h4>
+            <div class="row" style="border:0;padding:6px 0"><div><span>UPI ID</span><b>sribhakthamarkandeya@sbi</b></div><button class="copy" data-v="sribhakthamarkandeya@sbi" data-te="కాపీ">Copy</button></div>
+            <p data-te="Google Pay, PhonePe, Paytm, BHIM, YONO SBI వంటి ఏ UPI యాప్‌తోనైనా స్కాన్ చేయండి.">Scan with any UPI app: Google Pay, PhonePe, Paytm, BHIM or YONO SBI.</p>
+            <a class="btn btn-primary upi-open" href="upi://pay?pa=sribhakthamarkandeya@sbi&amp;pn=SRI%20BHAKTHA%20MARKANDEYA%20PADMASHALIYA%20NITYANA%20S&amp;mc=8398&amp;tr=&amp;tn=&amp;am=&amp;cu=INR&amp;url=&amp;mode=02&amp;purpose=00&amp;orgid=180102&amp;sign=MEUCIQCGSZ8ElwdcqY0dtNa2aojJi76mUj08lSsVZu+KC01ckgIgfe5uxntzG2r3F40QCx2zvCg/4vOSIx5JRdxULypP/lA=" data-te="UPI యాప్‌లో తెరవండి">Open in UPI app</a>
+            <p class="upi-note" data-te="UPI కి భారతీయ బ్యాంక్ ఖాతా (NRE/NRO సహా) అవసరం. విదేశాల నుండి బ్యాంక్ బదిలీని ఉపయోగించండి.">UPI needs an Indian bank account (NRE/NRO accounts included). From outside India, use the bank transfer details above.</p>
+          </div>
+        </div>
         <div class="note" data-te="నగదు బదిలీ చేసే ముందు దయచేసి ఖాతా వివరాలను బి. శంకర్ (92465 78980) గారితో నిర్ధారించుకోండి. మీ స్థల దాత నమోదు కోసం బదిలీ రిఫరెన్స్ నంబర్‌ను పంపండి.">Please confirm the account details with B. Shanker (92465 78980) before transferring, and share your transfer reference so your Sthala Daata enrollment can be recorded.</div>
       </div>
       <div class="contact">
